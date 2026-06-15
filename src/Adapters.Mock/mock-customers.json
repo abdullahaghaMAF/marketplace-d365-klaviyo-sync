@@ -1,0 +1,26 @@
+[
+  {
+    "id": "1001",
+    "email": "aisha.buyer@example.com",
+    "firstName": "Aisha",
+    "lastName": "Khan",
+    "profileType": "buyer",
+    "updatedAt": "2026-06-14T09:00:00Z"
+  },
+  {
+    "id": "1002",
+    "email": "omar.seller@example.com",
+    "firstName": "Omar",
+    "lastName": "Farooq",
+    "profileType": "seller",
+    "updatedAt": "2026-06-14T10:30:00Z"
+  },
+  {
+    "id": "1003",
+    "email": "lena.buyer@example.com",
+    "firstName": "Lena",
+    "lastName": "Schmidt",
+    "profileType": "buyer",
+    "updatedAt": "2026-06-14T11:15:00Z"
+  }
+]

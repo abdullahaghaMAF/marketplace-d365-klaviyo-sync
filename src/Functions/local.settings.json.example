@@ -1,0 +1,21 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "dotnet-isolated",
+
+    "SourceAdapter": "mock",
+    "Mock:FilePath": "mock-customers.json",
+
+    "Dataverse:Url": "https://YOURORG.crm.dynamics.com",
+    "Dataverse:TenantId": "YOUR_TENANT_ID",
+    "Dataverse:ClientId": "YOUR_CLIENT_ID",
+    "Dataverse:ClientSecret": "YOUR_CLIENT_SECRET",
+    "Dataverse:BuyerChoiceValue": "463970000",
+    "Dataverse:SellerChoiceValue": "463970001",
+
+    "Klaviyo:ApiKey": "pk_YOUR_PRIVATE_KEY",
+    "Klaviyo:BuyersListId": "UYgi7T",
+    "Klaviyo:SellersListId": "W4zSwr"
+  }
+}

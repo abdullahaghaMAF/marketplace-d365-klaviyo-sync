@@ -1,0 +1,28 @@
+## Build output
+bin/
+obj/
+out/
+*.user
+
+## Azure Functions local settings — CONTAINS SECRETS, never commit
+local.settings.json
+
+## Env files
+.env
+*.env
+
+## Rider / VS / VS Code
+.idea/
+.vs/
+.vscode/
+
+## OS
+.DS_Store
+Thumbs.db
+
+## NuGet
+*.nupkg
+packages/
+
+## Logs
+*.log
